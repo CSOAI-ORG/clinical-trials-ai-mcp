@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "clinical-trials-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "MCP server for clinical trials ai. Features search trials, check eligibility, get trial details. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+clinical-trials-ai-mcp = "server:main"
 clinical_trials_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
