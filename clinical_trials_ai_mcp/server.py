@@ -5,7 +5,7 @@ import urllib.error as _meter_urlerr
 Clinical Trials AI MCP Server - Search, compare, and evaluate clinical trials."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, time, hashlib
 from collections import defaultdict
